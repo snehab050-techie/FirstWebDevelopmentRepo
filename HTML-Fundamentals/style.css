@@ -73,7 +73,24 @@ button {
   padding: 10px 20px;
 }
 
+#pa {
+  background-color: cornflowerblue;
+  color: navy;
+  position: absolute;
+  top: 5800px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 2px solid black;
+}
 button:hover {
   background-color: black;
   color: green;
+}
+
+span {
+  text-align: center;
+  font-width: 50px;
+  font-style: italic;
+  background-color: white;
+  color: black;
 }
