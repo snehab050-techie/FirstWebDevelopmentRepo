@@ -22,3 +22,21 @@ h1 {
   font-family: monospace;
   text-align: center;
 }
+
+div {
+  height: 100px;
+  width: 250px;
+  background-color: crimson;
+}
+
+#id2 {
+  color: antiquewhite;
+  background-color: royalblue;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.headings {
+  background-color: cadetblue;
+  color: greenyellow;
+}
