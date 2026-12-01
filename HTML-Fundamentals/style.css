@@ -50,3 +50,15 @@ h1 {
   padding-left: 80px;
   padding: 50px 20px 40px 60px;
 }
+
+#parent {
+  background-color: lightblue;
+  width: 200px;
+  height: 200px;
+}
+
+#child {
+  background-color: rgb(196, 196, 83);
+  width: 100px;
+  height: 100px;
+}
