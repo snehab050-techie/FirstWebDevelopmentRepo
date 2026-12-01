@@ -1,7 +1,24 @@
 /* Cascading style sheets */
 /* Used to beautify the HTML elements */
 
+* {
+  margin: 0;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
 h1 {
   color: navy;
   background-color: pink;
+  font-size: xx-large;
+  font-weight: 1000;
+  font-style: italic;
+  font-family: monospace;
+  text-align: center;
 }
