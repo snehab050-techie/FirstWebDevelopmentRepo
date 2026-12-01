@@ -100,7 +100,13 @@ span {
   background-color: black;
   height: 300px;
   display: flex;
+  /* y - axis */
   align-items: center;
+  /* x-axis */
+  /* justify-content: center; */
+  justify-content: space-around;
+  /* justify-content: space-evenly;
+  justify-content: space-between; */
 }
 
 .ch {
