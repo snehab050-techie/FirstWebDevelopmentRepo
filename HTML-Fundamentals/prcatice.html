@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PraticePage</title>
+  </head>
+  <body>
+    <!-- page layout -->
+    <header>
+      <h1>Welcome to Food Vlog</h1>
+    </header>
+
+    <main>
+      <section>
+        South Foods:
+        <ol>
+          <li>Dosa</li>
+          <li>Idly</li>
+          <li>Anna Sambar</li>
+        </ol>
+      </section>
+
+      <article>Hey this is anout me</article>
+      <aside>Hey this is an add</aside>
+
+      <div>
+        <p>Hey this is a paragraph</p>
+        <ul>
+          <li>Item 1</li>
+          <li>Item 2</li>
+          <li>Item 3</li>
+        </ul>
+      </div>
+      <!-- student record -->
+      <caption>
+        Studet Details
+      </caption>
+      <table>
+        <thead>
+          <tr>
+            <th>Sl.No</th>
+            <th>Name</th>
+            <th>Grade</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Jhon</td>
+            <td>A</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Mark</td>
+            <td>A</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Login Page -->
+      <br />
+      <h4>Login Here!</h4>
+      <form action="/submit.php">
+        <label for="username" id="un"
+          >Email Id: <input type="text" id="un" placeholder="Enter email id" />
+        </label>
+        <br />
+        <br />
+        <label for="pwd" id="pw"
+          >Password:
+          <input type="password" id="pw" placeholder="Enter password"
+        /></label>
+        <br />
+        <br />
+        <text>Select Gender:</text>
+        <br />
+        <label for="genF" id="f">
+          <input type="radio" id="f" value="Female" name="gender" /> Female
+        </label>
+        <br />
+        <label for="genM" id="m">
+          <input type="radio" id="m" value="Male" name="gender" /> Male
+        </label>
+
+        <br />
+        <br />
+        <label for="sports" id="s" name="hey">
+          <input type="checkbox" name="tennis" id="s" /> Tennis
+          <input type="checkbox" name="badminton" id="s" /> Badminton
+        </label>
+        <br /><br />
+        <textarea name="txt" placeholder="Hey tell us more about yourself">
+        your story</textarea
+        >
+        <br />
+        <br />
+        <button type="submit">Login</button>
+      </form>
+
+      <br />
+      <!-- website inside another website iframe tag -->
+      <iframe
+        src="https://www.wikipedia.com"
+        frameborder="50"
+        width="500"
+      ></iframe>
+      <br />
+      <br />
+      <iframe
+        width="600"
+        height="300"
+        src="https://www.youtube.com/embed/kkOuRJ69BRY"
+        title="Learn HTML, CSS and JavaScript in Single Video | Basics of MERN Stack Development"
+        frameborder="0"
+        allow="
+          accelerometer;
+          autoplay;
+          clipboard-write;
+          encrypted-media;
+          gyroscope;
+          picture-in-picture;
+          web-share;
+        "
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+
+      <video src="myTourVideo.mp4">My Fav Tour Video</video>
+    </main>
+
+    <footer>
+      <a href="https://www.google.com">Contact Us</a>
+    </footer>
+  </body>
+</html>
