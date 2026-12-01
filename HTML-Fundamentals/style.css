@@ -93,4 +93,19 @@ span {
   font-style: italic;
   background-color: white;
   color: black;
+  margin: 10px 20px;
+}
+
+#prn {
+  background-color: black;
+  height: 300px;
+  display: flex;
+  align-items: center;
+}
+
+.ch {
+  background-color: crimson;
+  border: 2px solid white;
+  width: 90px;
+  height: 90px;
 }
