@@ -1,2 +1,7 @@
 /* Cascading style sheets */
 /* Used to beautify the HTML elements */
+
+h1 {
+  color: navy;
+  background-color: pink;
+}
