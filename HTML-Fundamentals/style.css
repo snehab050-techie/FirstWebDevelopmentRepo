@@ -53,12 +53,12 @@ h1 {
 
 #parent {
   background-color: lightblue;
-  width: 200px;
+  width: 400px;
   height: 200px;
 }
 
 #child {
   background-color: rgb(196, 196, 83);
-  width: 100px;
-  height: 100px;
+  width: 50%;
+  height: 50%;
 }
