@@ -22,3 +22,6 @@ console.log(num1 - num2);
 console.log(num1 * num2);
 console.log(num1 / num2);
 console.log(num1 % num2);
+
+//alert in js
+alert("Hey this is an alert");
