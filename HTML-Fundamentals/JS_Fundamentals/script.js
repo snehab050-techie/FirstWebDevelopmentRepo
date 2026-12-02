@@ -135,3 +135,54 @@ function addNums(a, b) {
 }
 var ans = addNums(10, 90);
 console.log(ans);
+
+function greet(person) {
+  console.log("good morning ", person);
+}
+greet("Sneha");
+
+// function can return a value
+function calculateSum(a, b) {
+  return a + b;
+}
+
+var res = calculateSum(10, 20);
+console.log(res);
+
+//first level function
+var res = function printHello() {
+  console.log("Hello");
+  return 20;
+};
+res(); //Hello // recommended
+// console.log(res); //prints whole function on console // not recommended
+
+// fat arrow function
+var res = () => {
+  console.log("Hello");
+};
+res();
+
+// let and const in JS
+// let - bahaves similar to var but it has block scope
+//const - used to declare constant variables whose values cannot be changed
+
+let x = 10;
+console.log(x);
+
+const s1 = "Sneha";
+const s2 = "Earns more";
+
+// s2 = "Earns less"; //error - cannot reassign a value to a constant variable
+console.log(s1, "-", s2);
+
+//Arrays in JS
+var arr = [10, 20, 30, 40, 50];
+console.log(arr);
+
+// index starts from zero in array
+console.log(arr[0]);
+
+// arrays can hold different type of data at once
+var arr1 = [10, "Sneha", false, "John", true, "Mark", "C"];
+console.log(arr1);
