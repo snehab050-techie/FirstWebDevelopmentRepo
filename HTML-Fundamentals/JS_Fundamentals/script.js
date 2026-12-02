@@ -374,9 +374,23 @@ console.log(phone2.model, " - ", phone2.price);
 var n8 = {
   per: "Mark",
   age: 45,
-  s: function greet() {
-    console.log("Hello", this.per);
+  greet: function () {
+    console.log("Hello Good morning");
   },
 };
 
-console.log(n8.s.call());
+console.log(n8.greet());
+
+// Array of objects in JS
+
+var arrOfObjs = [
+  { userName: "Mark", age: 67 },
+  { userName: "Alis", age: 73 },
+  { userName: "Lilly", age: 29 },
+];
+
+console.log(arrOfObjs);
+
+console.log(arrOfObjs[1]);
+
+console.log(arrOfObjs[2].userName);
