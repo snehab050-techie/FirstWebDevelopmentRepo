@@ -77,6 +77,19 @@ section .hero-text1 .video {
   border-radius: 100px;
   margin-top: 40px;
   margin-right: 200px;
+  background-image: url(https://images.unsplash.com/photo-1785403241656-f607e9cd538a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D);
+  background-size: cover;
+  /* background-position: top; */
+  padding: 5px;
+}
+
+.video .play {
+  height: 100%;
+  width: 75px;
+  background-color: black;
+  border-radius: 1000px;
+  display: flex;
+  align-items: center;
 }
 
 section .hero-text2 {
@@ -101,4 +114,12 @@ section .hero-text2 {
    */
   width: 700px;
   margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.play i {
+  color: greenyellow;
+  font-size: 40px;
+  margin-left: 20px;
 }

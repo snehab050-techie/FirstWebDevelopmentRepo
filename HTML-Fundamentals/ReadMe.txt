@@ -17,3 +17,7 @@ https://chromewebstore.google.com/detail/color-catcher/ndbillpccibeneleeeohnhpfa
 5. Unsplash: Images and videos
 
 https://unsplash.com/
+
+6. For icons
+
+https://remixicon.com/
