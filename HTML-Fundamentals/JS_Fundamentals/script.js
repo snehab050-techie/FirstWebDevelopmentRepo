@@ -394,3 +394,43 @@ console.log(arrOfObjs);
 console.log(arrOfObjs[1]);
 
 console.log(arrOfObjs[2].userName);
+
+// DOM - Document Object Model
+
+// 4 pillars of DOM
+
+// 1. Selection of an Element
+// 2. Changing HTML
+// 3. Changing CSS
+// 4. Event Listener
+
+// 1. Selection of an Element
+var a = document.querySelector("h1");
+console.log(a);
+
+//2.Changing HTML
+a.innerHTML = "Changed";
+
+//3. Changing CSS
+a.style.color = "greenyellow";
+a.style.backgroundColor = "royalblue";
+
+// 4. Event Listener
+a.addEventListener("click", function () {
+  console.log("Hello event");
+});
+
+a.addEventListener("click", function () {
+  a.innerHTML = "Rock";
+  a.style.color = "crimson";
+});
+
+a.addEventListener("mouseenter", function () {
+  a.innerHTML = "Heyyyyy";
+  a.style.color = "yellow";
+});
+
+a.addEventListener("dblclick", function () {
+  a.innerHTML = "dblclick";
+  a.style.color = "pink";
+});
