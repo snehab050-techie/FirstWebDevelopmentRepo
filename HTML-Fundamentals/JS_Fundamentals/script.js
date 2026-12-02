@@ -43,3 +43,51 @@ console.log("Email id is: ", em);
 // Data Types in JS
 // 1) Primitive - single type of data - Number, String, Boolean,undefined,null, Symbol, NaN(not a number) etc,.
 // 2) Reference - Array, Object, Functions
+
+var v1 = 10;
+var v2 = 20;
+
+console.log(v1 + v2); //30
+
+v2 = "Hello";
+
+console.log(v1 + v2); //10Hello
+console.log(v1 - v2); //NaN - Not a Number
+console.log(v1 * v2); //Nan
+console.log(v1 / v2); //NaN
+
+// conditional statements
+var age = prompt("Enter your age:");
+if (age < 18) {
+  console.log("You are a minor and cannot vote");
+} else if (age >= 18 && age < 70) {
+  console.log("You are an adult and can vote");
+} else {
+  console.log("You are a senior citizen and can vote");
+}
+
+// loops in js
+// for loop
+for (var i = 1; i <= 5; i++) {
+  console.log("The value of i is: ", i);
+}
+
+// while loop
+var a = 0;
+while (a < 5) {
+  console.log(a);
+  a++;
+}
+
+var f = 5;
+while (5 > 0) {
+  console.log(f);
+  f--; //updating variable - otherwise infinite loop
+}
+
+// do-while loop
+var h = 0;
+do {
+  console.log(h);
+  h++;
+} while (a < 5);
