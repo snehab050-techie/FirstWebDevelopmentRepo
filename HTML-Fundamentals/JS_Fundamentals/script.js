@@ -186,3 +186,157 @@ console.log(arr[0]);
 // arrays can hold different type of data at once
 var arr1 = [10, "Sneha", false, "John", true, "Mark", "C"];
 console.log(arr1);
+
+// add an element to array
+arr.push(60);
+console.log(arr);
+
+// last element will be removed from the arr
+arr.pop();
+console.log(arr);
+
+arr.length;
+
+// higher order functions in JS
+var arr2 = [10, 20, 30, 40, 50];
+// forEach - iterates through each element of the array and executes the callback function
+arr2.forEach(function (element) {
+  console.log("hello", element);
+});
+
+console.log("---------------");
+
+arr2.map(function (element) {
+  console.log("hello", element);
+});
+
+//filter - returns a new array with elements that pass the test implemented by the provided function
+var arr3 = [10, 20, 30, 40, 50];
+var filteredArr = arr3.filter(function (element) {
+  return element > 30;
+});
+
+console.log(filteredArr); // [40, 50]
+
+//reduce - applies a function against an accumulator and each element in the array (from left to right) to reduce it to a single value
+var arr4 = [10, 20, 30, 40, 50];
+var sum = arr4.reduce(function (accumulator, currentValue) {
+  return accumulator + currentValue;
+}, 0);
+console.log(sum); // 150
+
+// find - returns the value of the first element in the array that satisfies the provided testing function
+var arr5 = [10, 20, 30, 40, 50];
+var foundElement = arr5.find(function (element) {
+  return element > 30;
+});
+console.log(foundElement); // 40
+
+// some - tests whether at least one element in the array passes the test implemented by the provided function
+var arr6 = [10, 20, 30, 40, 50];
+var hasElementGreaterThan30 = arr6.some(function (element) {
+  return element > 30;
+});
+console.log(hasElementGreaterThan30); // true
+
+// every - tests whether all elements in the array pass the test implemented by the provided function
+var arr7 = [10, 20, 30, 40, 50];
+var allElementsGreaterThan5 = arr7.every(function (element) {
+  return element > 5;
+});
+console.log(allElementsGreaterThan5); // true
+
+// sort - sorts the elements of an array in place and returns the sorted array
+var arr8 = [50, 20, 40, 10, 30];
+arr8.sort(function (a, b) {
+  return a - b; // ascending order
+});
+console.log(arr8); // [10, 20, 30, 40, 50]
+
+// reverse - reverses the order of the elements in an array in place
+var arr9 = [10, 20, 30, 40, 50];
+arr9.reverse();
+console.log(arr9); // [50, 40, 30, 20, 10]
+
+// splice - changes the contents of an array by removing or replacing existing elements and/or adding new elements in place
+var arr10 = [10, 20, 30, 40, 50];
+arr10.splice(2, 1);
+console.log(arr10); // [10, 20, 40, 50] - removed 30
+
+// slice - returns a shallow copy of a portion of an array into a new array object selected from start to end (end not included) where start and end represent the index of items in that array
+var arr11 = [10, 20, 30, 40, 50];
+var slicedArr = arr11.slice(1, 4);
+console.log(slicedArr); // [20, 30, 40]
+
+// concat - used to merge two or more arrays. This method does not change the existing arrays, but instead returns a new array
+var arr12 = [10, 20, 30];
+var arr13 = [40, 50, 60];
+var mergedArr = arr12.concat(arr13);
+console.log(mergedArr); // [10, 20, 30, 40, 50, 60]
+
+// join - joins all elements of an array into a string and returns this string
+var arr14 = [10, 20, 30, 40, 50];
+var joinedString = arr14.join("-");
+console.log(joinedString); // "10-20-30-40-50"
+
+// indexOf - returns the first index at which a given element can be found in the array, or -1 if it is not present
+var arr15 = [10, 20, 30, 40, 50];
+var index = arr15.indexOf(30);
+console.log(index); // 2
+
+// lastIndexOf - returns the last index at which a given element can be found in the array, or -1 if it is not present
+var arr16 = [10, 20, 30, 40, 50, 30];
+var lastIndex = arr16.lastIndexOf(30);
+console.log(lastIndex); // 5
+
+// includes - determines whether an array includes a certain value among its entries, returning true or false as appropriate
+var arr17 = [10, 20, 30, 40, 50];
+var includesValue = arr17.includes(30);
+console.log(includesValue); // true
+
+// findIndex - returns the index of the first element in the array that satisfies the provided testing function. Otherwise, it returns -1, indicating that no element passed the test
+var arr18 = [10, 20, 30, 40, 50];
+var foundIndex = arr18.findIndex(function (element) {
+  return element > 30;
+});
+console.log(foundIndex); // 3
+
+// fill - changes all elements in an array to a static value, from a start index (default 0) to an end index (default array.length). It returns the modified array
+var arr19 = [10, 20, 30, 40, 50];
+arr19.fill(0, 1, 4);
+console.log(arr19); // [10, 0, 0, 0, 50]
+
+// flat - creates a new array with all sub-array elements concatenated into it recursively up to the specified depth
+var arr20 = [10, 20, [30, 40], [50, [60, 70]]];
+var flatArr = arr20.flat(2);
+console.log(flatArr); // [10, 20, 30, 40, 50, 60, 70]
+
+// flatMap - first maps each element using a mapping function, then flattens the result into a new array. It is identical to a map followed by a flat of depth 1
+var arr21 = [10, 20, 30];
+var flatMappedArr = arr21.flatMap(function (element) {
+  return [element * 2];
+});
+console.log(flatMappedArr); // [20, 40, 60]
+
+// Array.from - creates a new, shallow-copied Array instance from an array-like or iterable object
+var str = "Hello";
+var arr22 = Array.from(str);
+console.log(arr22); // ['H', 'e', 'l', 'l', 'o']
+
+// Array.isArray - determines whether the passed value is an Array
+var arr23 = [10, 20, 30];
+var isArray = Array.isArray(arr23);
+console.log(isArray); // true
+
+// Array.of - creates a new Array instance with a variable number of arguments, regardless of number or type of the arguments
+var arr24 = Array.of(10, 20, 30);
+console.log(arr24); // [10, 20, 30]
+
+// Array.prototype - allows you to add new methods to all array instances
+Array.prototype.customMethod = function () {
+  console.log("This is a custom method for arrays");
+};
+
+// Now all array instances will have the customMethod
+var arr25 = [10, 20, 30];
+arr25.customMethod(); // This is a custom method for arrays
