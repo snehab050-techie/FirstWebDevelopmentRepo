@@ -80,7 +80,7 @@ while (a < 5) {
 }
 
 var f = 5;
-while (5 > 0) {
+while (f > 0) {
   console.log(f);
   f--; //updating variable - otherwise infinite loop
 }
@@ -90,4 +90,25 @@ var h = 0;
 do {
   console.log(h);
   h++;
-} while (a < 5);
+} while (h < 5);
+
+//comaparision operators
+
+// == -> checks for only values irrespective of data type
+var v1 = 10;
+var v2 = "10";
+
+if (v1 == v2) {
+  console.log(true); //output
+} else {
+  console.log(false);
+}
+
+// === -> checks for value and data type
+var t1 = 10;
+var t2 = "20";
+if (t1 === t2) {
+  console.log(true);
+} else {
+  console.log(false); //output
+}
