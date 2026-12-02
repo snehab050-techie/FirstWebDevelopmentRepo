@@ -45,12 +45,19 @@ nav a {
   text-decoration: none;
 }
 
+nav a:hover {
+  background-color: black;
+  background-size: contain;
+  border-radius: 50px solid;
+  color: greenyellow;
+}
+
 section {
   padding: 60px 100px;
 }
 
 section .hero-text1 {
-  background-color: red;
+  /* background-color: red; */
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
@@ -61,4 +68,37 @@ section .hero-text1 {
   /* font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif; */
   font-weight: 900;
   line-height: 300x;
+}
+
+section .hero-text1 .video {
+  height: 85px;
+  width: 300px;
+  background-color: black;
+  border-radius: 100px;
+  margin-top: 40px;
+  margin-right: 200px;
+}
+
+section .hero-text2 {
+  /* background-color: red; */
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.hero-text2 h1 {
+  font-size: 160px;
+  /* font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif; */
+  font-weight: 900;
+  line-height: 300x;
+}
+
+.hero-text2 pre {
+  font-size: 24px;
+  /* font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif; */
+  font-weight: 540;
+  /* line-height: 300x;
+   */
+  width: 700px;
+  margin-bottom: 20px;
 }

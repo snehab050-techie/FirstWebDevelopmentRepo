@@ -1,15 +1,19 @@
-Google fonts:
+1. Google fonts:
 
 https://fonts.google.com/
 
-Web design reference:
+2. Web design reference:
 
 https://dasgrune.webflow.io/
 
-Color picker: Colorzilla Chrome extension
+3. Color picker: Colorzilla Chrome extension
 
 https://chromewebstore.google.com/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp?hl=en
 
-Color catcher chrome extension:
+4. Color catcher chrome extension:
 
 https://chromewebstore.google.com/detail/color-catcher/ndbillpccibeneleeeohnhpfapjmmopb
+
+5. Unsplash: Images and videos
+
+https://unsplash.com/
