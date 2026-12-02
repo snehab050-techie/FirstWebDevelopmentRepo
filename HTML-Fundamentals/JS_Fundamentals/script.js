@@ -340,3 +340,43 @@ Array.prototype.customMethod = function () {
 // Now all array instances will have the customMethod
 var arr25 = [10, 20, 30];
 arr25.customMethod(); // This is a custom method for arrays
+
+// Objects in JS
+
+var obj1 = {
+  naam: "Sneha",
+  age: 10,
+  isEmployee: true,
+};
+
+console.log(obj1);
+
+console.log(obj1.naam);
+
+var phone1 = {
+  model: "Samsung",
+  color: "Blue",
+  price: 80000,
+};
+
+console.log(phone1);
+console.log(phone1.model, " - ", phone1.price);
+
+var phone2 = {
+  model: "iPhone",
+  color: "White",
+  price: "70000",
+};
+
+console.log(phone2);
+console.log(phone2.model, " - ", phone2.price);
+
+var n8 = {
+  per: "Mark",
+  age: 45,
+  s: function greet() {
+    console.log("Hello", this.per);
+  },
+};
+
+console.log(n8.s.call());
