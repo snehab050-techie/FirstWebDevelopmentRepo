@@ -112,3 +112,26 @@ if (t1 === t2) {
 } else {
   console.log(false); //output
 }
+
+// other --> < , > , <= , >=, !=
+
+// functions in JS
+
+// parameterless
+function greet() {
+  console.log("Hey! have a good day");
+}
+
+greet();
+
+// print it 5 times
+for (var i = 1; i <= 5; i++) {
+  console.log(greet());
+}
+
+// parameterized
+function addNums(a, b) {
+  console.log(a + b);
+}
+var ans = addNums(10, 90);
+console.log(ans);
