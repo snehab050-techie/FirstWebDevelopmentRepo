@@ -152,6 +152,7 @@ section .hero-text2 {
   align-items: center;
   justify-content: center;
   border: 4px dotted #c2e926;
+  margin-right: 260px;
 }
 
 .arrow i {
