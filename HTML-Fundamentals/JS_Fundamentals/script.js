@@ -25,3 +25,14 @@ console.log(num1 % num2);
 
 //alert in js
 alert("Hey this is an alert");
+
+//confirm
+var ans = confirm("Hey are you an employee??");
+console.log(ans);
+
+//promt - can take input from user
+var n1 = prompt("Enter your name:");
+console.log(n1);
+
+// name is a reserved keyword in javascript
+// hence, don't use name, use other non-reserved keywords for naming variables
