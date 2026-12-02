@@ -36,3 +36,10 @@ console.log(n1);
 
 // name is a reserved keyword in javascript
 // hence, don't use name, use other non-reserved keywords for naming variables
+
+var em = prompt("Enter your email:");
+console.log("Email id is: ", em);
+
+// Data Types in JS
+// 1) Primitive - single type of data - Number, String, Boolean,undefined,null, Symbol, NaN(not a number) etc,.
+// 2) Reference - Array, Object, Functions
